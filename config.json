@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "creator": "✦ Anas Saputra",
+  "base_asset_url": "https://raw.githubusercontent.com/anasputra16/generator/main/",
+  "character": {
+    "name": "Mix-Match A",
+    "role": "Story Actor (No Lip-Sync)",
+    "poses": [
+      { "id": 1, "file": "Pose1.png", "label": "Overthinking / Lelah Merenung" },
+      { "id": 2, "file": "Pose2.png", "label": "Menulis / Refleksi di Buku Catatan" },
+      { "id": 3, "file": "Pose3.png", "label": "Melangkah / Bergerak Maju" },
+      { "id": 4, "file": "Pose4.png", "label": "Lega / Tersenyum Tenang" },
+      { "id": 5, "file": "Pose5.png", "label": "Menatap Layar HP / FOMO" },
+      { "id": 6, "file": "Pose6.png", "label": "Menikmati Minuman Hangat" },
+      { "id": 7, "file": "Pose7.png", "label": "Burnout / Terbebani Pikiran" },
+      { "id": 8, "file": "Pose8.png", "label": "Mendapat Pencerahan / Ide Baru" },
+      { "id": 9, "file": "Pose9.png", "label": "Memakai Headphone / Menenangkan Diri" },
+      { "id": 10, "file": "Pose10.png", "label": "Memberi Dukungan Hangat / Motivasi" }
+    ]
+  },
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "presets": {
+      "mobile_hd": { "width": 720, "height": 1280, "fps": 60 },
+      "full_hd": { "width": 1080, "height": 1920, "fps": 60 }
+    },
+    "typography": {
+      "primary_font": "Plus Jakarta Sans",
+      "accent_font": "Lora",
+      "subtitle_y_range": [1380, 1480],
+      "watermark_y": 190,
+      "watermark_opacity": 0.42
+    }
+  }
+}
